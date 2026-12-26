@@ -2,7 +2,7 @@
 
 A Flask API that predicts future hemoglobin for people with sickle cell disease, using an XGBoost model.
 
-> Research prototype. It is not a medical device and must not be used for diagnosis or treatment.
+> Research prototype. It is not yet a medical device and must not be used for diagnosis or treatment.
 
 ## Run it
 
@@ -12,20 +12,6 @@ python app.py
 ```
 
 The API runs at `http://localhost:5000`.
-
-## Endpoint
-
-`POST /predict`
-
-Send one patient record as JSON. The expected column names are stored in `scd_hb_model_columns.joblib`. Missing columns are filled with 0.
-
-Response:
-
-```json
-{ "predicted_future_hb": 9.8 }
-```
-
-The number above is only an example.
 
 ## Model
 
